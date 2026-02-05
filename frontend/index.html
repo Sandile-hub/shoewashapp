@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selec-Dor Shoe Wash</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+<h1>Selec-Dor Shoe Wash</h1>
+<p>Book • Track • Pay</p>
+</header>
+
+<nav>
+<button onclick="showSection('book')">Book Wash</button>
+<button onclick="showSection('track')">Track Shoes</button>
+<button onclick="showSection('pay')">Payments</button>
+</nav>
+
+
+<div class="container">
+
+
+<!-- Booking Section -->
+<div id="book" class="card">
+<h2>Book a Shoe Wash</h2>
+
+
+<input type="text" id="name" placeholder="Your Name">
+<input type="text" id="phone" placeholder="Phone Number">
+
+
+<select id="service">
+<option value="Basic">Basic Wash - R50</option>
+<option value="Deep">Deep Clean - R100</option>
+<option value="Premium">Premium Care - R150</option>
+</select>
+
+<input type="text" id="brand" placeholder="Shoe Brand">
+
+<button class="action" onclick="bookWash()">Book Now</button>
+</div>
+
+
+
+
+<!-- Tracking Section -->
+<div id="track" class="card hidden">
+<h2>Track Your Shoes</h2>
+
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Service</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="bookingTable"></tbody>
+</table>
+</div>
+
+<!-- Payment Section -->
+<div id="pay" class="card hidden">
+<h2>Make Payment</h2>
+
+<select id="paymentBooking"></select>
+
+<select id="paymentMethod">
+<option>Credit/Debit Card</option>
+<option>Mobile Money</option>
+<option>Bank Transfer</option>
+</select>
+
+<button class="action" onclick="makePayment()">Pay Now</button>
+
+<p id="paymentMsg"></p>
+</div>
+
+
+</div>
+
+
+<footer>
+<p>© 2026 Selec-Dor Shoe Wash</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
